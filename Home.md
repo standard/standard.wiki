@@ -1,6 +1,4 @@
-Right now, the best way to learn about `standard` is to just install it and give it a try on your code.
-
-Only the important rules are mentioned in the [README](https://github.com/feross/standard/blob/master/README.md), for succinctness. The goal of this wiki is to enumerate all the rules. Please help :)
+Right now, the best way to learn about `standard` is to just install it and give it a try on your code. Only the important rules are mentioned in the [README](https://github.com/feross/standard/blob/master/README.md), for succinctness. The goal of this wiki is to enumerate all the rules. Please help :)
 
 # Rules
 
